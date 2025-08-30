@@ -1,0 +1,84 @@
+.app-container {
+  font-family: Roboto;
+}
+
+.nav-bar {
+  background-color: #3367d6;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.app-logo {
+  width: 100px;
+  margin-right: auto;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: #2850a7;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.search-icon {
+  width: 20px;
+  margin-right: 8px;
+}
+
+.search-container input {
+  border: none;
+  background: transparent;
+  outline: none;
+  color: white;
+}
+
+.history-container {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  background: white;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.time {
+  margin-right: 20px;
+  color: #64748b;
+}
+
+.domain-logo {
+  width: 24px;
+  margin-right: 10px;
+}
+
+.details {
+  flex-grow: 1;
+}
+
+.title {
+  font-weight: bold;
+}
+
+.url {
+  color: #64748b;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.empty-view {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
